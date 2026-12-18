@@ -1,0 +1,22 @@
+.found{margin:16px 0 0;padding:16px 19px 17px;border:1px solid #cfdbca;border-left:4px solid #50766a;border-radius:3px;background:#edf2e9;color:var(--green)}
+.found h3{font-size:calc(var(--font) + 7px);letter-spacing:.08em;margin:2px 0 5px}
+.actions{margin-top:14px;gap:6px}.asideNote{font-size:14px;margin-top:8px;color:#53605a}
+.stamp{font:14px/1.6 "Microsoft YaHei",sans-serif;color:var(--red);margin:14px 0 3px;letter-spacing:1px}
+.pair{padding:12px 0 3px;break-inside:avoid}
+.pair+.pair:has(.yi){border-top:1px dashed #e0dacd;margin-top:11px}
+.verse{font:var(--font)/1.75 var(--song);letter-spacing:.035em;color:#242e2b}
+.yi{font-size:max(14px,calc(var(--font) - 3px));line-height:1.9;color:#355850;letter-spacing:.015em}
+.pair .yi{border-left:2px solid #c3cfc4;margin:7px 0 2px;padding-left:13px}
+.hourBlock{padding:12px 0 8px}.hourBlock+.hourBlock{border-top:1px solid var(--rule);margin-top:6px}
+.hourBlock .stamp{margin:0 0 5px}.hourBlock .pair{padding-top:0}.hourBlock .pair+.pair:has(.yi){padding-top:10px}
+.chosen{background:#edf2e9;padding:14px;margin:12px 0;border-radius:4px}
+details{margin-top:15px}summary{cursor:pointer;color:var(--green);padding:5px 0}summary:hover{color:var(--red)}.raw summary{font-size:13px;color:var(--mut)}
+#read section{scroll-margin-top:108px}#fallback{width:100%;min-height:115px}
+#find #birthday .on{width:100%;padding:10px 0;margin-top:10px;letter-spacing:.08em}
+#find details{border-top:1px solid var(--rule);padding-top:8px}#find .muted{font-size:13px}
+#find label{min-width:150px}#find input{width:100%;padding:10px}
+#find #err:empty{display:none}.tools{gap:4px}.tools button{padding:5px 7px}
+@media(max-width:690px){#read{padding:14px 15px 25px}.found{padding:12px}.tools button,.tools select{font-size:12px}.verse{letter-spacing:.01em}#find{padding:18px}#read h2{font-size:23px}}
+@media print{.found{border:none;padding:0}.raw,.actions,#fallback{display:none}.pair{break-inside:avoid}#read .yi{color:#333}}
+
+.hourBlock .stamp button{margin-left:14px;padding:2px 7px;color:var(--green);font-size:12px}
